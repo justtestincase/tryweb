@@ -1,1 +1,11 @@
-# Welcome to the Streamlit tutorial
+import streamlit as st
+hello = "Hello"
+# For a title
+
+st.title(hello)
+
+# For a Subtitle
+st.subheader(hello)
+# For writing paraghraphs
+st.write(hello)
+
