@@ -8,3 +8,11 @@
 simplify the module</h3>
 
 <h3>So the total first line is : import streamlit as st</h3>
+
+## the you are gonna find three elements that are :
+
+### st.title
+### st.subheader
+### st.write
+
+<h2></h2>
